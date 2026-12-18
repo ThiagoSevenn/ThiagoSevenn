@@ -30,6 +30,20 @@ I am looking for opportunities as a **Java Backend Developer or Java/Angular Ful
 - Code organization, business rules, and technical documentation.
 - Continuously improving my skills in automated testing, application security, Docker, and CI/CD.
 
+## Projetos em destaque | Featured Projects
+
+### SIGER: [access](https://github.com/ThiagoSevenn/SIGER)
+- Corporate meeting management system.
+- Java · Spring Boot · Angular · PostgreSQL
+
+### FinControl: [access](https://github.com/ThiagoSevenn/FinControl)
+- Personal finance management system.
+- Node.js · Express · PostgreSQL
+
+### LeetCode: [access](https://github.com/ThiagoSevenn/LeetCodeRepository)
+- Coding challenge solutions using Java.
+- Java · Algorithms · Data Structures
+
 ## Contact
 
 - **LinkedIn:** [linkedin.com/in/thiagonevessc0711](https://www.linkedin.com/in/thiagonevessc0711)
