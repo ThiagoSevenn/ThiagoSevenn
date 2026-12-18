@@ -30,6 +30,20 @@ Busco oportunidades como **Desenvolvedor Backend Java ou Desenvolvedor Full Stac
 - Organização de código, regras de negócio e documentação técnica.
 - Evolução contínua em testes automatizados, segurança de aplicações, Docker e CI/CD.
 
+## Projetos em destaque | Featured Projects
+
+### SIGER: [acessar](https://github.com/ThiagoSevenn/SIGER)
+- Sistema corporativo de gerenciamento de reuniões.
+- Java · Spring Boot · Angular · PostgreSQL
+
+### FinControl: [acessar](https://github.com/ThiagoSevenn/FinControl)
+- Sistema de controle financeiro pessoal.
+- Node.js · Express · PostgreSQL
+
+### LeetCode: [acessar](https://github.com/ThiagoSevenn/LeetCodeRepository)
+- Resolução de desafios utilizando Java.
+- Java · Algorithms · Data Structures
+
 ## Contato
 
 - **LinkedIn:** [linkedin.com/in/thiagonevessc0711](https://www.linkedin.com/in/thiagonevessc0711)
